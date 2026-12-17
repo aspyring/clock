@@ -17,7 +17,7 @@ Built with C# and Windows Forms (.NET 8).
 Sessions are appended to a single running log:
 
 ```
-%USERPROFILE%\Documents\CodingClock\time_log.csv
+%USERPROFILE%\Documents\clock\log.csv
 ```
 
 Example:
@@ -68,7 +68,7 @@ The output path is printed at the end of the publish. The resulting exe doesn't 
 
 The whole app is one file, `Program.cs`:
 
-- `MainForm` builds the UI in code (no designer files) and handles clock in, clock out and reset.
+- `MainForm` builds the UI in code and handles clock in, clock out and reset.
 - Session state is stored as JSON so an unfinished session can be resumed.
 - CSV writing is a simple append with proper quote escaping.
 
